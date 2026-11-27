@@ -1,6 +1,6 @@
 # FleetManager Web
 
-Versão web do FleetManager, aplicativo de gerenciamento de frotas desenvolvido para a disciplina de **Programação para Dispositivos Móveis**.
+Versão web do FleetManager, aplicativo de gerenciamento de frotas desenvolvido para a disciplina de **Programação Web II**.
 
 Construída com **React + TypeScript + Vite**, com armazenamento local no navegador (localStorage).
 
@@ -72,9 +72,8 @@ src/
 
 ## Decisões técnicas
 
-- **Camada de storage isolada:** as funções em `src/storage` são assíncronas e têm os mesmos nomes da versão mobile. Trocar o localStorage por uma API exige mexer só nesses arquivos.
+- **Camada de storage isolada:** as funções em `src/storage` são assíncronas. Trocar o localStorage por uma API exige mexer só nesses arquivos.
 - **HashRouter:** as rotas usam `#`, o que permite publicar em qualquer hospedagem estática sem configuração extra.
-- **Lógica compartilhada com o app mobile:** `types` e `utils` são praticamente idênticos, só `storage`, telas e estilos foram adaptados para a web.
 - **Gráfico sem biblioteca:** o `BarChart` é feito apenas com `div` e CSS.
 - **PDF:** o relatório é aberto em uma nova aba e o navegador imprime ("Salvar como PDF").
 
@@ -83,7 +82,5 @@ src/
 - Dados ficam apenas no navegador (não sincronizam entre dispositivos)
 - Backend com autenticação e banco na nuvem (ex.: Supabase)
 - Fotos dos veículos, GPS e notificações de manutenção preventiva
-
-## Autor
 
 Seu Nome - Curso de Sistemas de Programação
